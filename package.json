@@ -1,0 +1,13 @@
+{
+  "name": "rabbit-demo",
+  "version": "1.0.0",
+  "description": "RabbitMQ producer/consumer demo",
+  "main": "index.js",
+  "scripts": {
+    "producer": "node producer.js",
+    "consumer": "node consumer.js"
+  },
+  "dependencies": {
+    "amqplib": "^1.0.3"
+  }
+}
